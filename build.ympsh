@@ -1,4 +1,4 @@
-#!/usr/bin/ymp sh
+#!/usr/bin/env ympsh
 # define variables
 if eq $destdir /
     echo Error: destdir is not defined
