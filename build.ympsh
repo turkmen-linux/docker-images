@@ -8,6 +8,6 @@ set mirror https://gitlab.com/sulix/packages/binary-repo/-/raw/master/$uri
 set no-emerge true
 # bootstrap creation
 bootstrap @sys.base ymp
+clean
 cd $destdir
-exec --destdir=/ ls
 exec --destdir=/ -- bash -c 'tar -cv . | docker import -'
