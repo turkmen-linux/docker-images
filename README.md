@@ -10,4 +10,4 @@ Image available here: <br> https://gitlab.com/sulix/devel/assets/docker-images/c
 
 ## Using image
 1. pull from gitlab: `docker pull registry.gitlab.com/sulix/devel/assets/docker-images`
-1. create container: `docker run -it registry.gitlab.com/sulix/devel/assets/docker-images /bin/bash`
+1. create container: `docker run -it registry.gitlab.com/sulix/devel/assets/docker-images /bin/sh`
