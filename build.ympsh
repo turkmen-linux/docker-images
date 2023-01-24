@@ -4,7 +4,7 @@ if eq $destdir /
     echo Error: destdir is not defined
     exit 1
 endif
-set mirror https://gitlab.com/sulix/packages/binary-repo/-/raw/master/$uri
+set mirror https://gitlab.com/turkman/packages/binary-repo/-/raw/master/$uri
 set no-emerge true
 # bootstrap creation
 bootstrap @sys.base ymp
