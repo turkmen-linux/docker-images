@@ -10,4 +10,4 @@ set no-emerge true
 # bootstrap creation
 bootstrap @sys.base ymp file
 clean
-exec --destdir=/ -- bash -c 'tar -cv -C rootfs . | docker import -'
+exec --destdir=/ -- bash -c "tar -cv -C rootfs . | docker import -"
