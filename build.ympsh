@@ -8,6 +8,8 @@ set mirror https://gitlab.com/turkman/packages/binary-repo/-/raw/master/$uri
 key --add https://gitlab.com/turkman/packages/binary-repo/-/raw/master/ymp-index.yaml.asc
 set no-emerge true
 # bootstrap creation
-bootstrap @sys.base ymp file
+bootstrap @sys.base ymp file --ignore-gpg
 clean
-exec --destdir=/ -- bash -c "tar -cv -C rootfs . | docker import -"
+exec ldconfig
+# run this:
+# tar -cv -C rootfs . | docker import -
