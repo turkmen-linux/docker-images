@@ -4,11 +4,12 @@ if eq $destdir /
     echo Error: destdir is not defined
     exit 1
 endif
+set ignore-gpg true
 set mirror https://gitlab.com/turkman/packages/binary-repo/-/raw/master/$uri
 key --add https://gitlab.com/turkman/packages/binary-repo/-/raw/master/ymp-index.yaml.asc
 set no-emerge true
 # bootstrap creation
-bootstrap @sys.base ymp file --ignore-gpg
+bootstrap @sys.base ymp file
 clean
 exec ldconfig
 # run this:
