@@ -5,8 +5,8 @@ if eq $destdir /
     exit 1
 endif
 set ignore-gpg true
-set mirror https://gitlab.com/turkman/packages/binary-repo/-/raw/master/$uri
-key --add https://gitlab.com/turkman/packages/binary-repo/-/raw/master/ymp-index.yaml.asc
+set mirror https://gitlab.com/turkmen-linux/packages/binary-repo/-/raw/master/$uri
+key --add https://gitlab.com/turkmen-linux/packages/binary-repo/-/raw/master/ymp-index.yaml.asc
 set no-emerge true
 # bootstrap creation
 bootstrap @sys.base ymp file
