@@ -1,4 +1,4 @@
 build: clean
-	ympsh ./build.ympsh --destdir=rootfs --verbose
+	bash build.sh
 clean:
 	rm -rf rootfs
